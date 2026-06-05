@@ -1,0 +1,6 @@
+{
+  "name": "Geely BSD - PT Dwi Putra Motor",
+  "description": "Landing page resmi dealer Geely BSD oleh PT Dwi Putra Motor. Temukan unit premium Geely EX2, Geely EX5, dan Geely Starray EM-i.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
